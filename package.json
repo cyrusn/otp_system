@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@zxing/browser": "^0.1.5",
+    "@zxing/library": "^0.21.3",
     "archiver": "^7.0.1",
     "archiver-zip-encrypted": "^2.0.0",
     "better-sqlite3": "^13.0.3",

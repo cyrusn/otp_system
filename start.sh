@@ -1,4 +1,6 @@
 #!/bin/bash
+set -euo pipefail
+
 echo "[Remote Start] Launching otp-system container..."
 
 # Create database data folder on host if not exists
